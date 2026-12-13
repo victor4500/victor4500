@@ -1,138 +1,116 @@
-<h1 align="center">👨‍💻 Victor Lopes</h1>
+# 👨‍💻 Sergio Victor Lopes Rocha
 
 <p align="center">
-🔐 Estudante de Cybersegurança | 💻 Desenvolvedor | 🛡️ Foco em Segurança Ofensiva
+🔐 Suporte N2 | 🎓 Estudante de Cibersegurança | 🛡️ Foco em AppSec / Segurança da Informação
 </p>
 
 ---
 
 ## 🧠 Sobre mim
 
-Sou estudante de **Cybersegurança** com foco em evoluir na área de **Pentest** e segurança de aplicações.
+Trabalho com **suporte técnico N2** em provedor de fibra óptica e estudo **Tecnólogo em Cibersegurança** na Anhanguera, com conclusão prevista para julho de 2027.
 
-Tenho grande interesse em **desenvolvimento de sistemas**, pois acredito que para proteger bem uma aplicação é necessário entender profundamente como ela funciona internamente.
+Meu maior interesse dentro da cibersegurança é **Application Security (AppSec)**: entender como uma aplicação funciona por dentro para identificar vulnerabilidades, testar em ambiente controlado e ajudar a corrigi-las.
 
-Busco constantemente aprender na prática, estudando vulnerabilidades, redes e também desenvolvendo projetos próprios.
+No dia a dia, trabalho com redes e suporte a clientes usando ferramentas como **SSH/PuTTY, OLT, ONU, ERP Voalle, PPPoE, VLAN e VoIP**, além de monitoramento de rede e de incidentes.
 
 ---
 
 ## 🎯 Objetivos
 
-* Me tornar um profissional de **Cybersegurança**
-* Aprimorar conhecimentos em **segurança web e redes**
-* Desenvolver aplicações com foco em **segurança**
-* Criar ferramentas próprias voltadas para segurança
+* Evoluir para uma função júnior em **Segurança da Informação**, com foco em AppSec
+* Aprofundar conhecimentos em **segurança web, redes e OWASP Top 10**
+* Construir laboratórios práticos e documentar o aprendizado aqui no GitHub
+* Desenvolver aplicações pensando em segurança desde o início
 
 ---
 
-## 🛠️ Tecnologias e Conhecimentos
+## 🛠️ Tecnologias e conhecimentos
 
 ### 💻 Linguagens
 
 * Python
-* Java
-* JavaScript
-* Typescript
 * C#
+* Java
+* JavaScript / TypeScript
 * HTML & CSS
+
+### 🌐 Redes e suporte
+
+* Redes de computadores
+* PPPoE e VLAN
+* SSH / PuTTY
+* OLT e ONU
+* ERP Voalle
+* VoIP
+* Monitoramento de rede e de incidentes
 
 ### 🐧 Sistemas
 
-* Linux (Ubuntu)
-* Debian serve
+* Linux (Ubuntu e Debian)
 * Noções de Kali Linux
 * Windows
 
 ---
 
-## 🔐 Fundamentos de Cybersegurança
+## 🔐 Segurança da informação
 
-* Conceitos básicos de Pentest
+* Segurança de aplicações web (AppSec)
 * OWASP Top 10 (estudando)
-* Noções de redes e protocolos
+* Fundamentos de Pentest
 * Análise básica de vulnerabilidades
-* Segurança em aplicações web
+* Redes e protocolos
+
+### 🔧 Ferramentas que estudo e pratico
+
+* Burp Suite
+* Nmap
+* Wireshark / tcpdump
+* Gobuster / Dirsearch
+* Nikto, ffuf e SQLmap
+* Netcat
+* Wazuh
+* Splunk e ELK Stack
 
 ---
-## 🔧 Ferramentas
 
-### 🔴 Red Team
-- Nmap 
-- Wireshark 
-- Burp Suite 
-- Gobuster / Dirsearch 
-- Netcat
-- Nikto
-- ffuf
-- SQLmap
-- tcpdump
-- strace
+## 🧪 Laboratórios em desenvolvimento
 
-### 🔵 Blue Team
-- Wazuh
-- Splunk
-- ELK Stack
-- htop / top
-- journalctl
-  
----
-## ⚙️ Ferramentas de Desenvolvimento
+Projetos de estudo que estou construindo e documentando:
 
-- Git & GitHub  
-- VS Code  
-- Postman  
-- Docker  
-- Node.js & PostgreSQL 
+* **AppSec** — OWASP Juice Shop, Burp Suite e testes SAST/DAST
+* **SOC / Blue Team** — laboratório de SIEM com Wazuh
+* **IAM** — Microsoft Entra ID, MFA e acesso condicional
+* **GRC** — avaliação de riscos com base na ISO 27001
 
 ---
 
 ## 📚 Atualmente estudando
 
-* Pentest Web
+* Segurança de aplicações web e OWASP Top 10
 * Redes de computadores
+* Inglês
 * Python para automação
 * Linux voltado para segurança
-* Java
 
 ---
 
+## 🧩 Abordagem de estudo
 
-## 📈 Evolução
-
-- [✔] Lógica de programação
-- [✔] Fundamentos de desenvolvimento
-- [🔄] Redes de computadores
-- [🔄] Pentest Web
-- [🔄] Exploração de vulnerabilidades
-- [ ] Engenharia reversa
-
----
-
-## 🧩 Abordagem de Estudo
-
-1. Entender como o sistema funciona  
-2. Identificar possíveis vulnerabilidades  
-3. Testar falhas em ambiente controlado  
-4. Corrigir e fortalecer a segurança  
-
----
-
-## 🧪 Prática
-
-- Estudos baseados em OWASP Top 10  
-- Testes realizados em ambientes controlados  
-- Prática com ferramentas de enumeração e análise
+1. Entender como o sistema funciona
+2. Identificar possíveis vulnerabilidades
+3. Testar falhas em ambiente controlado
+4. Corrigir e fortalecer a segurança
 
 ---
 
 ## 📫 Contato
 
-* 📧 Email: [sla133278@gmail.com]
-* 💼 LinkedIn: não tem no momento.
+* 📧 E-mail: victorlopes450@outlook.com
+* 💼 LinkedIn: [linkedin.com/in/sergio-victor-lopes-rocha](https://www.linkedin.com/in/sergio-victor-lopes-rocha/)
 
 ---
 
 ## ⚡ Mentalidade
 
 > Entender como um sistema funciona é o primeiro passo para saber como protegê-lo.
-> Para proteger um sistema, é necessário primeiro entender como atacá-lo.
