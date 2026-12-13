@@ -47,7 +47,8 @@ No dia a dia, trabalho com redes e suporte a clientes usando ferramentas como **
 
 ### 🐧 Sistemas
 
-* Linux (Ubuntu e Debian)
+* Arch Linux (sistema principal, usuário avançado)
+* Ubuntu e Debian
 * Noções de Kali Linux
 * Windows
 
